@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Yukina Tamagotchi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game-container">
+    <div id="screen">
+        <div class="stats">
+            <div>🍖 <span id="hunger">100</span></div>
+            <div>🎾 <span id="happiness">100</span></div>
+            <div>💤 <span id="energy">100</span></div>
+        </div>
+        
+        <div id="pet-container">
+            <!-- SVG del Bull Terrier Nero -->
+            <svg id="bull-terrier" viewBox="0 0 100 100" xmlns="http://www.w3.org">
+                <path class="body-part" d="M30,25 Q50,15 70,30 L75,65 Q75,85 50,90 Q25,85 25,65 Z" fill="#1a1a1a"/>
+                <path class="ear-l" d="M35,27 L25,10 L45,23 Z" fill="#1a1a1a"/>
+                <path class="ear-r" d="M65,27 L75,10 L55,23 Z" fill="#1a1a1a"/>
+                <circle cx="40" cy="50" r="3" fill="white"/>
+                <circle cx="60" cy="50" r="2" fill="white"/>
+                <path d="M45,80 Q50,75 55,80 L50,85 Z" fill="#000"/>
+                <path id="tongue" d="M48,85 Q50,95 52,85 Z" fill="#ff4d4d" style="display:none;"/>
+            </svg>
+        </div>
+        
+        <div id="message">Bau! Benvenuta Faustina, io sono Yukina!!!</div>
+    </div>
+
+    <div class="controls">
+        <button onclick="feed()">PAPPA</button>
+        <button onclick="play()">GIOCO</button>
+        <button onclick="sleepToggle()" id="btn-sleep">NANNA</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
